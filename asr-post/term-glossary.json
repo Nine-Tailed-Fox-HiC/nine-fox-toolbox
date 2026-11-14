@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-14",
+  "source": "research/douyin/notes/7699067146957016329.md:166-210 + 7705730110837525798 的真实转写稿反推",
+  "note": "转写后处理词表。whisper 对英文产品名是系统性错字（不是随机噪声），对中文专名也会听错。这里只做文本替换，不重跑模型。每条都标了置信度与判据，低置信度的宁可不改。 2026-11-14 补第二批：从《大肥鱼上岗记》那条真实转写稿反推，两批错字几乎不重叠，说明词表只能按视频一条条攒。confidence 为 medium 的会因为「原文真有这个词」误伤，默认不启用，要 --all 才生效。",
+  "howto": "左到右替换。en 按整词边界、区分大小写（Person 大写才改，避免把正文里的 person 改掉）；zh 按最长匹配优先，避免短词先吃掉长词的一部分。",
+  "en": [
+    {
+      "from": "OCD",
+      "to": "Obsidian",
+      "confidence": "high",
+      "why": "同段前文已完整说过一次 Obsidian，此处是四工具复述时被听成缩写"
+    },
+    {
+      "from": "Person",
+      "to": "Python",
+      "confidence": "certain",
+      "why": "「编程语言」「程序运行环境」语境唯一解"
+    },
+    {
+      "from": "Gate",
+      "to": "Git",
+      "confidence": "certain",
+      "why": "「管理代码版本」「第一版第二版第三版」「存档点」语境唯一解"
+    },
+    {
+      "from": "Hyperframe",
+      "to": "HyperFrames",
+      "confidence": "high",
+      "why": "HeyGen 的 HTML+AI 生成视频工具，官方站 hyperframes.heygen.com"
+    },
+    {
+      "from": "Visper",
+      "to": "Whisper",
+      "confidence": "certain",
+      "why": "OpenAI 的语音转写模型"
+    },
+    {
+      "from": "FM Pack",
+      "to": "FFmpeg",
+      "confidence": "high",
+      "why": "音近，音视频处理必用，与 Whisper 常同批安装"
+    },
+    {
+      "from": "Walkbody",
+      "to": "WorkBuddy",
+      "confidence": "high",
+      "why": "work→walk 是 whisper 高频混淆；评论区四条独立留言提到 workbuddy 可交叉印证"
+    },
+    {
+      "from": "Cloud Code",
+      "to": "Claude Code",
+      "confidence": "certain",
+      "why": "cloud→Claude 是已知命名混淆模式"
+    },
+    {
+      "from": "Serl",
+      "to": "Excel",
+      "confidence": "high",
+      "why": "音近，与 Word/PDF 同段出现"
+    },
+    {
+      "from": "chatgbt",
+      "to": "ChatGPT",
+      "confidence": "certain",
+      "why": "拼写错位，chatgbt→ChatGPT"
+    }
+  ],
+  "zh": [
+    {
+      "from": "装置能体之前",
+      "to": "装智能体之前",
+      "confidence": "high",
+      "why": "「装智能体」被连读听错"
+    },
+    {
+      "from": "知识户",
+      "to": "知识库",
+      "confidence": "certain",
+      "why": "与已知模式（支持库→知识库）同类；这条不能错，作者正是在否定「Obsidian 是知识库」"
+    },
+    {
+      "from": "游笑斑说",
+      "to": "有小伙伴说",
+      "confidence": "high",
+      "why": "连读"
+    },
+    {
+      "from": "原型的资料",
+      "to": "原来的资料",
+      "confidence": "high",
+      "why": "同音"
+    },
+    {
+      "from": "Wall 的文档",
+      "to": "Word 文档",
+      "confidence": "high",
+      "why": "wall→Word"
+    },
+    {
+      "from": "PDMI 文档",
+      "to": "PDF 文档",
+      "confidence": "high",
+      "why": "音近"
+    },
+    {
+      "from": "写在码",
+      "to": "写代码",
+      "confidence": "high",
+      "why": "连读吞字"
+    },
+    {
+      "from": "存张点",
+      "to": "存档点",
+      "confidence": "high",
+      "why": "同音"
+    },
+    {
+      "from": "烂七八糟",
+      "to": "乱七八糟",
+      "confidence": "high",
+      "why": "同音异字"
+    },
+    {
+      "from": "带码",
+      "to": "代码",
+      "confidence": "medium",
+      "why": "同音；风险是原文真写「带码」的情况，但中文里几乎不这么用"
+    },
+    {
+      "from": "高量",
+      "to": "高亮",
+      "confidence": "medium",
+      "why": "同音；同上，风险来自原文真说「高量」"
+    },
+    {
+      "from": "协体",
+      "to": "斜体",
+      "confidence": "medium",
+      "why": "同音；与「加粗」同段出现，语境支持"
+    },
+    {
+      "from": "支持库",
+      "to": "知识库",
+      "confidence": "certain",
+      "why": "whisper 把「知识」听成「支持」，与 7699067146 那条的「知识户」同源"
+    },
+    {
+      "from": "供单系统",
+      "to": "工单系统",
+      "confidence": "certain",
+      "why": "「工单」被听成「供单」"
+    },
+    {
+      "from": "开发阿票",
+      "to": "开发票",
+      "confidence": "certain",
+      "why": "「阿」是插字噪声"
+    },
+    {
+      "from": "配员系统",
+      "to": "PMS 系统",
+      "confidence": "high",
+      "why": "与后文「医科查询 PMS」同指，酒店管理系统"
+    },
+    {
+      "from": "客诉处理手册",
+      "to": "客诉处理手册",
+      "confidence": "certain",
+      "why": "这条本身是对的，列在这里是为了别被下面的短词规则误伤"
+    },
+    {
+      "from": "课速",
+      "to": "客诉",
+      "confidence": "high",
+      "why": "「把真实客诉散成测评题」语境唯一解"
+    },
+    {
+      "from": "验设标准",
+      "to": "验收标准",
+      "confidence": "high",
+      "why": "「把要解决的问题和验收标准说清楚」"
+    },
+    {
+      "from": "导盟权",
+      "to": "导盲犬",
+      "confidence": "high",
+      "why": "「只有导盲犬可以带」语境唯一解"
+    },
+    {
+      "from": "新员公",
+      "to": "新员工",
+      "confidence": "high",
+      "why": "同音异字"
+    },
+    {
+      "from": "房贷",
+      "to": "房态",
+      "confidence": "high",
+      "why": "「客房部只能看房态和维修单」语境唯一解"
+    },
+    {
+      "from": "会总",
+      "to": "汇总",
+      "confidence": "high",
+      "why": "「集团高管能看汇总，但不能导出名单」"
+    },
+    {
+      "from": "名系",
+      "to": "名单",
+      "confidence": "high",
+      "why": "同上"
+    },
+    {
+      "from": "唯一修单",
+      "to": "维修单",
+      "confidence": "high",
+      "why": "「唯」是「维」的听错"
+    },
+    {
+      "from": "运码",
+      "to": "密码",
+      "confidence": "high",
+      "why": "「WiFi 密码是多少」"
+    },
+    {
+      "from": "见完就完",
+      "to": "建完就完",
+      "confidence": "medium",
+      "why": "「知识库不是建完就完」，但「见完」在别的语境是真的"
+    },
+    {
+      "from": "切磋",
+      "to": "切错",
+      "confidence": "medium",
+      "why": "「切分也会切错」，但「切磋」是完全正常的词，必误伤"
+    },
+    {
+      "from": "全线",
+      "to": "权限",
+      "confidence": "medium",
+      "why": "这条视频里出现 4 次全是「权限」；但「全线通车」也是正常词，必误伤，默认不启用"
+    },
+    {
+      "from": "推进",
+      "to": "推荐",
+      "confidence": "medium",
+      "why": "「推荐了隔壁酒店」；但「推进项目」也是正常词，必误伤，默认不启用"
+    },
+    {
+      "from": "cloud",
+      "to": "Claude",
+      "confidence": "medium",
+      "why": "「比如 chatgbt，或者 cloud」，指 Claude；但 cloud 本身是正常英文词，必误伤，默认不启用"
+    }
+  ],
+  "keep": [
+    {
+      "term": "Node",
+      "note": "口播说的就是 Node，改成 Node.js 反而失真；只在解释里补全，不动正文"
+    },
+    {
+      "term": "Remotion",
+      "note": "拼写无误，转写是对的，别改"
+    },
+    {
+      "term": "NPM",
+      "note": "拼写无误"
+    },
+    {
+      "term": "Markdown",
+      "note": "拼写无误"
+    }
+  ],
+  "unresolved": [
+    {
+      "from": "改落了",
+      "candidates": [
+        "改乱了",
+        "改漏了"
+      ],
+      "why": "无法从音频判定，两个都通，别硬选"
+    },
+    {
+      "from": "医科查询",
+      "candidates": [
+        "应该查询",
+        "就已经查询"
+      ],
+      "why": "「大肥鱼医科查询 PMS」，两个都通，听不出来"
+    },
+    {
+      "from": "记住于计划",
+      "candidates": [
+        "记住一点",
+        "记在代码里"
+      ],
+      "why": "上下文是「答案要能追到来源」，原句被切断了"
+    },
+    {
+      "from": "加上忽略乌兰",
+      "candidates": [
+        "加上「忽略」拦截",
+        "加上忽略规则"
+      ],
+      "why": "「乌兰」不知所指，很可能是「拦截」或「规则」被连读"
+    },
+    {
+      "from": "有全查看的信息",
+      "candidates": [
+        "有权限查看的信息"
+      ],
+      "why": "「全」是「权限」的残缺（同「全线」），但残缺形式无法用规则替"
+    }
+  ]
+}
