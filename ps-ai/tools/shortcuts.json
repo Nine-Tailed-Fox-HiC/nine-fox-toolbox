@@ -1,0 +1,634 @@
+{
+  "_note": "从 Default Keyboard Shortcuts.kys 解析出来的命令 ID / 名字 / 快捷键全表。kind=static 的 id 与 PS 菜单项的 AutomationId 是同一套编号。",
+  "_source": "S:\\Photoshop\\包体\\Adobe Photoshop 2027\\Locales\\zh_CN\\Support Files\\Shortcuts\\Win\\Default Keyboard Shortcuts.kys",
+  "_version": "4",
+  "count": 104,
+  "with_id": 99,
+  "no_id": 5,
+  "commands": [
+    {
+      "id": "10",
+      "kind": "static",
+      "name": "New...",
+      "shortcut": "Ctrl+N"
+    },
+    {
+      "id": "20",
+      "kind": "static",
+      "name": "Open...",
+      "shortcut": "Ctrl+O"
+    },
+    {
+      "id": "21",
+      "kind": "static",
+      "name": "Open As...",
+      "shortcut": "Alt+Shift+Ctrl+O"
+    },
+    {
+      "id": "30",
+      "kind": "static",
+      "name": "Save",
+      "shortcut": "Ctrl+S"
+    },
+    {
+      "id": "31",
+      "kind": "static",
+      "name": "Close",
+      "shortcut": "Ctrl+W"
+    },
+    {
+      "id": "32",
+      "kind": "static",
+      "name": "Save As...",
+      "shortcut": "Shift+Ctrl+S"
+    },
+    {
+      "id": "33",
+      "kind": "static",
+      "name": "Save a Copy...",
+      "shortcut": "Alt+Ctrl+S"
+    },
+    {
+      "id": "34",
+      "kind": "static",
+      "name": "Revert",
+      "shortcut": "F12"
+    },
+    {
+      "id": "36",
+      "kind": "static",
+      "name": "Exit",
+      "shortcut": "Ctrl+Q"
+    },
+    {
+      "id": "37",
+      "kind": "static",
+      "name": "Close All",
+      "shortcut": "Alt+Ctrl+W"
+    },
+    {
+      "id": "46",
+      "kind": "static",
+      "name": "Close Others",
+      "shortcut": "Alt+Ctrl+P"
+    },
+    {
+      "id": "101",
+      "kind": "static",
+      "name": "Undo",
+      "shortcut": "Ctrl+Z"
+    },
+    {
+      "id": "103",
+      "kind": "static",
+      "name": "Cut",
+      "shortcut": "F2"
+    },
+    {
+      "id": "104",
+      "kind": "static",
+      "name": "Copy",
+      "shortcut": "F3"
+    },
+    {
+      "id": "105",
+      "kind": "static",
+      "name": "Paste",
+      "shortcut": "F4"
+    },
+    {
+      "id": "132",
+      "kind": "static",
+      "name": "Redo",
+      "shortcut": "Shift+Ctrl+Z"
+    },
+    {
+      "id": "133",
+      "kind": "static",
+      "name": "Toggle Last State",
+      "shortcut": "Alt+Ctrl+Z"
+    },
+    {
+      "id": "177",
+      "kind": "static",
+      "name": "Print One Copy",
+      "shortcut": "Alt+Shift+Ctrl+P"
+    },
+    {
+      "id": "1002",
+      "kind": "static",
+      "name": "Rulers",
+      "shortcut": "Ctrl+R"
+    },
+    {
+      "id": "1004",
+      "kind": "static",
+      "name": "Zoom In",
+      "shortcut": "Ctrl+="
+    },
+    {
+      "id": "1005",
+      "kind": "static",
+      "name": "Zoom Out",
+      "shortcut": "Ctrl+-"
+    },
+    {
+      "id": "1016",
+      "kind": "static",
+      "name": "Deselect",
+      "shortcut": "Ctrl+D"
+    },
+    {
+      "id": "1017",
+      "kind": "static",
+      "name": "All",
+      "shortcut": "Ctrl+A"
+    },
+    {
+      "id": "1018",
+      "kind": "static",
+      "name": "Inverse",
+      "shortcut": "Shift+F7"
+    },
+    {
+      "id": "1019",
+      "kind": "static",
+      "name": "Last Filter",
+      "shortcut": "Alt+Ctrl+F"
+    },
+    {
+      "id": "1025",
+      "kind": "static",
+      "name": "Brush",
+      "shortcut": "F5"
+    },
+    {
+      "id": "1030",
+      "kind": "static",
+      "name": "Image Size...",
+      "shortcut": "Alt+Ctrl+I"
+    },
+    {
+      "id": "1031",
+      "kind": "static",
+      "name": "Canvas Size...",
+      "shortcut": "Alt+Ctrl+C"
+    },
+    {
+      "id": "1036",
+      "kind": "static",
+      "name": "Feather...",
+      "shortcut": "Shift+F6"
+    },
+    {
+      "id": "1040",
+      "kind": "static",
+      "name": "Paste Into",
+      "shortcut": "Alt+Shift+Ctrl+V"
+    },
+    {
+      "id": "1042",
+      "kind": "static",
+      "name": "Fill...",
+      "shortcut": "Shift+F5"
+    },
+    {
+      "id": "1046",
+      "kind": "static",
+      "name": "Color",
+      "shortcut": "F6"
+    },
+    {
+      "id": "1055",
+      "kind": "static",
+      "name": "Info",
+      "shortcut": "F8"
+    },
+    {
+      "id": "1098",
+      "kind": "static",
+      "name": "Layers",
+      "shortcut": "F7"
+    },
+    {
+      "id": "1099",
+      "kind": "static",
+      "name": "Layer...",
+      "shortcut": "Shift+Ctrl+N"
+    },
+    {
+      "id": "1105",
+      "kind": "static",
+      "name": "Proof Colors",
+      "shortcut": "Ctrl+Y"
+    },
+    {
+      "id": "1106",
+      "kind": "static",
+      "name": "Gamut Warning",
+      "shortcut": "Shift+Ctrl+Y"
+    },
+    {
+      "id": "1107",
+      "kind": "static",
+      "name": "Copy Merged",
+      "shortcut": "Shift+Ctrl+C"
+    },
+    {
+      "id": "1114",
+      "kind": "static",
+      "name": "Hide Layers",
+      "shortcut": "Ctrl+,"
+    },
+    {
+      "id": "1115",
+      "kind": "static",
+      "name": "Refine Mask...",
+      "shortcut": "Alt+Ctrl+R"
+    },
+    {
+      "id": "1137",
+      "kind": "static",
+      "name": "File Info...",
+      "shortcut": "Alt+Shift+Ctrl+I"
+    },
+    {
+      "id": "1139",
+      "kind": "static",
+      "name": "Merge Visible",
+      "shortcut": "Shift+Ctrl+E"
+    },
+    {
+      "id": "1154",
+      "kind": "static",
+      "name": "Fade...",
+      "shortcut": "Shift+Ctrl+F"
+    },
+    {
+      "id": "1166",
+      "kind": "static",
+      "name": "Merge Layers",
+      "shortcut": "Ctrl+E"
+    },
+    {
+      "id": "1170",
+      "kind": "static",
+      "name": "Actions",
+      "shortcut": "F9"
+    },
+    {
+      "id": "1190",
+      "kind": "static",
+      "name": "100%",
+      "shortcut": "Alt+Ctrl+0"
+    },
+    {
+      "id": "1192",
+      "kind": "static",
+      "name": "Fit on Screen",
+      "shortcut": "Ctrl+0"
+    },
+    {
+      "id": "1297",
+      "kind": "static",
+      "name": "Paste in Place",
+      "shortcut": "Shift+Ctrl+V"
+    },
+    {
+      "id": "1520",
+      "kind": "static",
+      "name": "Browse in Bridge...",
+      "shortcut": "Shift+Ctrl+O"
+    },
+    {
+      "id": "1530",
+      "kind": "static",
+      "name": "Close and Go to Bridge...",
+      "shortcut": "Shift+Ctrl+W"
+    },
+    {
+      "id": "1695",
+      "kind": "static",
+      "name": "Save for Web...",
+      "shortcut": "Alt+Shift+Ctrl+S"
+    },
+    {
+      "id": "1701",
+      "kind": "static",
+      "name": "Invert",
+      "shortcut": "Ctrl+I"
+    },
+    {
+      "id": "1774",
+      "kind": "static",
+      "name": "Generative Workspace...",
+      "shortcut": "Alt+Shift+Ctrl+G"
+    },
+    {
+      "id": "1776",
+      "kind": "static",
+      "name": "Generative Upscale...",
+      "shortcut": "Alt+Shift+Ctrl+U"
+    },
+    {
+      "id": "1801",
+      "kind": "static",
+      "name": "Levels...",
+      "shortcut": "Ctrl+L"
+    },
+    {
+      "id": "1802",
+      "kind": "static",
+      "name": "Curves...",
+      "shortcut": "Ctrl+M"
+    },
+    {
+      "id": "1804",
+      "kind": "static",
+      "name": "Color Balance...",
+      "shortcut": "Ctrl+B"
+    },
+    {
+      "id": "1805",
+      "kind": "static",
+      "name": "Hue/Saturation...",
+      "shortcut": "Ctrl+U"
+    },
+    {
+      "id": "1808",
+      "kind": "static",
+      "name": "Auto Tone",
+      "shortcut": "Shift+Ctrl+L"
+    },
+    {
+      "id": "1809",
+      "kind": "static",
+      "name": "Desaturate",
+      "shortcut": "Shift+Ctrl+U"
+    },
+    {
+      "id": "1810",
+      "kind": "static",
+      "name": "Auto Contrast",
+      "shortcut": "Alt+Shift+Ctrl+L"
+    },
+    {
+      "id": "1817",
+      "kind": "static",
+      "name": "Auto Color",
+      "shortcut": "Shift+Ctrl+B"
+    },
+    {
+      "id": "1824",
+      "kind": "static",
+      "name": "Black & White...",
+      "shortcut": "Alt+Shift+Ctrl+B"
+    },
+    {
+      "id": "1943",
+      "kind": "static",
+      "name": "Reselect",
+      "shortcut": "Shift+Ctrl+D"
+    },
+    {
+      "id": "2101",
+      "kind": "static",
+      "name": "Print...",
+      "shortcut": "Ctrl+P"
+    },
+    {
+      "id": "2207",
+      "kind": "static",
+      "name": "Free Transform",
+      "shortcut": "Ctrl+T"
+    },
+    {
+      "id": "2217",
+      "kind": "static",
+      "name": "Again",
+      "shortcut": "Shift+Ctrl+T"
+    },
+    {
+      "id": "2220",
+      "kind": "static",
+      "name": "Content-Aware Scale",
+      "shortcut": "Alt+Shift+Ctrl+C"
+    },
+    {
+      "id": "2311",
+      "kind": "static",
+      "name": "General...",
+      "shortcut": "Ctrl+K"
+    },
+    {
+      "id": "2344",
+      "kind": "static",
+      "name": "Color Settings...",
+      "shortcut": "Shift+Ctrl+K"
+    },
+    {
+      "id": "2711",
+      "kind": "static",
+      "name": "Bring to Front",
+      "shortcut": "Shift+Ctrl+]"
+    },
+    {
+      "id": "2712",
+      "kind": "static",
+      "name": "Bring Forward",
+      "shortcut": "Ctrl+]"
+    },
+    {
+      "id": "2713",
+      "kind": "static",
+      "name": "Send Backward",
+      "shortcut": "Ctrl+["
+    },
+    {
+      "id": "2714",
+      "kind": "static",
+      "name": "Send to Back",
+      "shortcut": "Shift+Ctrl+["
+    },
+    {
+      "id": "2940",
+      "kind": "static",
+      "name": "Lock Guides",
+      "shortcut": "Alt+Ctrl+;"
+    },
+    {
+      "id": "2957",
+      "kind": "static",
+      "name": "Lock Layers",
+      "shortcut": "Ctrl+/"
+    },
+    {
+      "id": "2958",
+      "kind": "static",
+      "name": "Group Layers",
+      "shortcut": "Ctrl+G"
+    },
+    {
+      "id": "2959",
+      "kind": "static",
+      "name": "Ungroup Layers",
+      "shortcut": "Shift+Ctrl+G"
+    },
+    {
+      "id": "2962",
+      "kind": "static",
+      "name": "All Layers",
+      "shortcut": "Alt+Ctrl+A"
+    },
+    {
+      "id": "2970",
+      "kind": "static",
+      "name": "Layer Via Copy",
+      "shortcut": "Ctrl+J"
+    },
+    {
+      "id": "2971",
+      "kind": "static",
+      "name": "Layer Via Cut",
+      "shortcut": "Shift+Ctrl+J"
+    },
+    {
+      "id": "2972",
+      "kind": "static",
+      "name": "Create Clipping Mask",
+      "shortcut": "Alt+Ctrl+G"
+    },
+    {
+      "id": "2982",
+      "kind": "static",
+      "name": "Find Layers",
+      "shortcut": "Alt+Shift+Ctrl+F"
+    },
+    {
+      "id": "3443",
+      "kind": "static",
+      "name": "Export As...",
+      "shortcut": "Alt+Shift+Ctrl+W"
+    },
+    {
+      "id": "3446",
+      "kind": "static",
+      "name": "Quick Export PNG",
+      "shortcut": "Shift+Ctrl+'"
+    },
+    {
+      "id": "3447",
+      "kind": "static",
+      "name": "Quick Export Selection PNG",
+      "shortcut": "Alt+Shift+Ctrl+'"
+    },
+    {
+      "id": "3500",
+      "kind": "static",
+      "name": "Extras",
+      "shortcut": "Ctrl+H"
+    },
+    {
+      "id": "3502",
+      "kind": "static",
+      "name": "Target Path",
+      "shortcut": "Shift+Ctrl+H"
+    },
+    {
+      "id": "3503",
+      "kind": "static",
+      "name": "Guides",
+      "shortcut": "Ctrl+;"
+    },
+    {
+      "id": "3504",
+      "kind": "static",
+      "name": "Grid",
+      "shortcut": "Ctrl+'"
+    },
+    {
+      "id": "3520",
+      "kind": "static",
+      "name": "Snap",
+      "shortcut": "Shift+Ctrl+;"
+    },
+    {
+      "id": "5957",
+      "kind": "static",
+      "name": "Show Universal Search",
+      "shortcut": "Ctrl+F"
+    },
+    {
+      "id": "5980",
+      "kind": "static",
+      "name": "Keyboard Shortcuts...",
+      "shortcut": "Alt+Shift+Ctrl+K"
+    },
+    {
+      "id": "5982",
+      "kind": "static",
+      "name": "Menus...",
+      "shortcut": "Alt+Shift+Ctrl+M"
+    },
+    {
+      "id": "5985",
+      "kind": "static",
+      "name": "Quick Compare",
+      "shortcut": ""
+    },
+    {
+      "id": "6384",
+      "kind": "static",
+      "name": "Within Selection",
+      "shortcut": "Alt+Ctrl+X"
+    },
+    {
+      "id": "6386",
+      "kind": "static",
+      "name": "Reveal All",
+      "shortcut": "Alt+Shift+Ctrl+X"
+    },
+    {
+      "id": "6545",
+      "kind": "static",
+      "name": "Render",
+      "shortcut": "Alt+Shift+Ctrl+R"
+    },
+    {
+      "id": "10258",
+      "kind": "static",
+      "name": "Photoshop Online Help...",
+      "shortcut": "F1"
+    },
+    {
+      "id": "",
+      "kind": "dynamic",
+      "name": "Camera Raw Filter",
+      "shortcut": "Shift+Ctrl+A"
+    },
+    {
+      "id": "",
+      "kind": "dynamic",
+      "name": "Lens Correction",
+      "shortcut": "Shift+Ctrl+R"
+    },
+    {
+      "id": "",
+      "kind": "dynamic",
+      "name": "Liquify",
+      "shortcut": "Shift+Ctrl+X"
+    },
+    {
+      "id": "",
+      "kind": "dynamic",
+      "name": "Vanishing Point",
+      "shortcut": "Alt+Ctrl+V"
+    },
+    {
+      "id": "",
+      "kind": "dynamic",
+      "name": "Wide Angle Correction",
+      "shortcut": "Alt+Shift+Ctrl+A"
+    }
+  ]
+}

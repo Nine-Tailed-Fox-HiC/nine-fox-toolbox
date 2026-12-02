@@ -1,0 +1,3635 @@
+{
+  "generated": "2026-11-18 08:05:43",
+  "hwnd": 5637624,
+  "menubar": [
+    {
+      "name": "文件(F)",
+      "center": [
+        188,
+        85
+      ]
+    },
+    {
+      "name": "编辑(E)",
+      "center": [
+        286,
+        85
+      ]
+    },
+    {
+      "name": "图像(I)",
+      "center": [
+        381,
+        85
+      ]
+    },
+    {
+      "name": "图层(L)",
+      "center": [
+        476,
+        85
+      ]
+    },
+    {
+      "name": "文字(Y)",
+      "center": [
+        575,
+        85
+      ]
+    },
+    {
+      "name": "选择(S)",
+      "center": [
+        675,
+        85
+      ]
+    },
+    {
+      "name": "滤镜(T)",
+      "center": [
+        775,
+        85
+      ]
+    },
+    {
+      "name": "视图(V)",
+      "center": [
+        876,
+        85
+      ]
+    },
+    {
+      "name": "增效工具",
+      "center": [
+        987,
+        85
+      ]
+    },
+    {
+      "name": "窗口(W)",
+      "center": [
+        1101,
+        85
+      ]
+    },
+    {
+      "name": "帮助(H)",
+      "center": [
+        1207,
+        85
+      ]
+    }
+  ],
+  "menus": {
+    "文件": {
+      "menu_title": "文件(F)",
+      "count": 32,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "10",
+          "enabled": true,
+          "center": [
+            376,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "20",
+          "enabled": true,
+          "center": [
+            376,
+            172
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "1520",
+          "enabled": true,
+          "center": [
+            376,
+            214
+          ]
+        },
+        {
+          "i": 3,
+          "type": "MenuItemControl",
+          "aid": "21",
+          "enabled": true,
+          "center": [
+            376,
+            256
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "22",
+          "enabled": true,
+          "center": [
+            376,
+            298
+          ]
+        },
+        {
+          "i": 5,
+          "type": "MenuItemControl",
+          "aid": "2100",
+          "enabled": false,
+          "center": [
+            376,
+            340
+          ]
+        },
+        {
+          "i": 6,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            366
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "31",
+          "enabled": true,
+          "center": [
+            376,
+            393
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "37",
+          "enabled": true,
+          "center": [
+            376,
+            435
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "46",
+          "enabled": false,
+          "center": [
+            376,
+            477
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "1530",
+          "enabled": true,
+          "center": [
+            376,
+            519
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "30",
+          "enabled": true,
+          "center": [
+            376,
+            561
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "32",
+          "enabled": true,
+          "center": [
+            376,
+            603
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "33",
+          "enabled": true,
+          "center": [
+            376,
+            645
+          ]
+        },
+        {
+          "i": 14,
+          "type": "MenuItemControl",
+          "aid": "34",
+          "enabled": false,
+          "center": [
+            376,
+            687
+          ]
+        },
+        {
+          "i": 15,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            713
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            376,
+            740
+          ]
+        },
+        {
+          "i": 17,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            766
+          ]
+        },
+        {
+          "i": 18,
+          "type": "MenuItemControl",
+          "aid": "1032",
+          "enabled": true,
+          "center": [
+            376,
+            793
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "3090",
+          "enabled": true,
+          "center": [
+            376,
+            835
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "3092",
+          "enabled": false,
+          "center": [
+            376,
+            877
+          ]
+        },
+        {
+          "i": 21,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            903
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            376,
+            930
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            376,
+            972
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            376,
+            1014
+          ]
+        },
+        {
+          "i": 25,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            1040
+          ]
+        },
+        {
+          "i": 26,
+          "type": "MenuItemControl",
+          "aid": "1137",
+          "enabled": true,
+          "center": [
+            376,
+            1067
+          ]
+        },
+        {
+          "i": 27,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            1093
+          ]
+        },
+        {
+          "i": 28,
+          "type": "MenuItemControl",
+          "aid": "2101",
+          "enabled": true,
+          "center": [
+            376,
+            1120
+          ]
+        },
+        {
+          "i": 29,
+          "type": "MenuItemControl",
+          "aid": "177",
+          "enabled": true,
+          "center": [
+            376,
+            1162
+          ]
+        },
+        {
+          "i": 30,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            376,
+            1188
+          ]
+        },
+        {
+          "i": 31,
+          "type": "MenuItemControl",
+          "aid": "36",
+          "enabled": true,
+          "center": [
+            376,
+            1215
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "10",
+        "20",
+        "1520",
+        "21",
+        "22",
+        "31",
+        "37",
+        "1530",
+        "30",
+        "32",
+        "33",
+        "1032",
+        "3090",
+        "1137",
+        "2101",
+        "177",
+        "36"
+      ]
+    },
+    "编辑": {
+      "menu_title": "编辑(E)",
+      "count": 52,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "101",
+          "enabled": true,
+          "center": [
+            552,
+            58
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "132",
+          "enabled": false,
+          "center": [
+            552,
+            100
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "133",
+          "enabled": true,
+          "center": [
+            552,
+            142
+          ]
+        },
+        {
+          "i": 3,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            168
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "1154",
+          "enabled": false,
+          "center": [
+            552,
+            195
+          ]
+        },
+        {
+          "i": 5,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            221
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "103",
+          "enabled": false,
+          "center": [
+            552,
+            248
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "104",
+          "enabled": true,
+          "center": [
+            552,
+            290
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "1107",
+          "enabled": true,
+          "center": [
+            552,
+            332
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "105",
+          "enabled": false,
+          "center": [
+            552,
+            374
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "1298",
+          "enabled": false,
+          "center": [
+            552,
+            416
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "106",
+          "enabled": false,
+          "center": [
+            552,
+            458
+          ]
+        },
+        {
+          "i": 12,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            484
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "5957",
+          "enabled": true,
+          "center": [
+            552,
+            511
+          ]
+        },
+        {
+          "i": 14,
+          "type": "MenuItemControl",
+          "aid": "3392",
+          "enabled": true,
+          "center": [
+            552,
+            553
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "3393",
+          "enabled": true,
+          "center": [
+            552,
+            595
+          ]
+        },
+        {
+          "i": 16,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            621
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "1042",
+          "enabled": true,
+          "center": [
+            552,
+            648
+          ]
+        },
+        {
+          "i": 18,
+          "type": "MenuItemControl",
+          "aid": "1043",
+          "enabled": true,
+          "center": [
+            552,
+            690
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "1510",
+          "enabled": false,
+          "center": [
+            552,
+            732
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "26010",
+          "enabled": true,
+          "center": [
+            552,
+            774
+          ]
+        },
+        {
+          "i": 21,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            800
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "2220",
+          "enabled": true,
+          "center": [
+            552,
+            827
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "2221",
+          "enabled": true,
+          "center": [
+            552,
+            869
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "17001",
+          "enabled": true,
+          "center": [
+            552,
+            911
+          ]
+        },
+        {
+          "i": 25,
+          "type": "MenuItemControl",
+          "aid": "2207",
+          "enabled": true,
+          "center": [
+            552,
+            953
+          ]
+        },
+        {
+          "i": 26,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            552,
+            995
+          ]
+        },
+        {
+          "i": 27,
+          "type": "MenuItemControl",
+          "aid": "25070",
+          "enabled": true,
+          "center": [
+            552,
+            1037
+          ]
+        },
+        {
+          "i": 28,
+          "type": "MenuItemControl",
+          "aid": "1237",
+          "enabled": false,
+          "center": [
+            552,
+            1079
+          ]
+        },
+        {
+          "i": 29,
+          "type": "MenuItemControl",
+          "aid": "1238",
+          "enabled": false,
+          "center": [
+            552,
+            1121
+          ]
+        },
+        {
+          "i": 30,
+          "type": "MenuItemControl",
+          "aid": "2260",
+          "enabled": true,
+          "center": [
+            552,
+            1163
+          ]
+        },
+        {
+          "i": 31,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            1189
+          ]
+        },
+        {
+          "i": 32,
+          "type": "MenuItemControl",
+          "aid": "1029",
+          "enabled": true,
+          "center": [
+            552,
+            1216
+          ]
+        },
+        {
+          "i": 33,
+          "type": "MenuItemControl",
+          "aid": "1038",
+          "enabled": true,
+          "center": [
+            552,
+            1258
+          ]
+        },
+        {
+          "i": 34,
+          "type": "MenuItemControl",
+          "aid": "5624",
+          "enabled": false,
+          "center": [
+            552,
+            1300
+          ]
+        },
+        {
+          "i": 35,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            1326
+          ]
+        },
+        {
+          "i": 36,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            552,
+            1353
+          ]
+        },
+        {
+          "i": 37,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            1379
+          ]
+        },
+        {
+          "i": 38,
+          "type": "MenuItemControl",
+          "aid": "1215",
+          "enabled": true,
+          "center": [
+            552,
+            1406
+          ]
+        },
+        {
+          "i": 39,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            552,
+            1448
+          ]
+        },
+        {
+          "i": 40,
+          "type": "MenuItemControl",
+          "aid": "1613",
+          "enabled": true,
+          "center": [
+            552,
+            1490
+          ]
+        },
+        {
+          "i": 41,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            1516
+          ]
+        },
+        {
+          "i": 42,
+          "type": "MenuItemControl",
+          "aid": "2344",
+          "enabled": true,
+          "center": [
+            552,
+            1543
+          ]
+        },
+        {
+          "i": 43,
+          "type": "MenuItemControl",
+          "aid": "2345",
+          "enabled": true,
+          "center": [
+            552,
+            1585
+          ]
+        },
+        {
+          "i": 44,
+          "type": "MenuItemControl",
+          "aid": "1212",
+          "enabled": true,
+          "center": [
+            552,
+            1627
+          ]
+        },
+        {
+          "i": 45,
+          "type": "MenuItemControl",
+          "aid": "1213",
+          "enabled": true,
+          "center": [
+            552,
+            1669
+          ]
+        },
+        {
+          "i": 46,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            552,
+            1695
+          ]
+        },
+        {
+          "i": 47,
+          "type": "MenuItemControl",
+          "aid": "5980",
+          "enabled": true,
+          "center": [
+            552,
+            1722
+          ]
+        },
+        {
+          "i": 48,
+          "type": "MenuItemControl",
+          "aid": "5982",
+          "enabled": true,
+          "center": [
+            552,
+            1764
+          ]
+        },
+        {
+          "i": 49,
+          "type": "MenuItemControl",
+          "aid": "5983",
+          "enabled": true,
+          "center": [
+            552,
+            1806
+          ]
+        },
+        {
+          "i": 50,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            552,
+            1848
+          ]
+        },
+        {
+          "i": 51,
+          "type": "MenuItemControl",
+          "aid": "5984",
+          "enabled": true,
+          "center": [
+            552,
+            1890
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "101",
+        "133",
+        "104",
+        "1107",
+        "5957",
+        "3392",
+        "3393",
+        "1042",
+        "1043",
+        "26010",
+        "2220",
+        "2221",
+        "17001",
+        "2207",
+        "25070",
+        "2260",
+        "1029",
+        "1038",
+        "1215",
+        "1613",
+        "2344",
+        "2345",
+        "1212",
+        "1213",
+        "5980",
+        "5982",
+        "5983",
+        "5984"
+      ]
+    },
+    "图像": {
+      "menu_title": "图像(I)",
+      "count": 25,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            555,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            156
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            555,
+            183
+          ]
+        },
+        {
+          "i": 3,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            209
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "1808",
+          "enabled": true,
+          "center": [
+            555,
+            236
+          ]
+        },
+        {
+          "i": 5,
+          "type": "MenuItemControl",
+          "aid": "1810",
+          "enabled": true,
+          "center": [
+            555,
+            278
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "1817",
+          "enabled": true,
+          "center": [
+            555,
+            320
+          ]
+        },
+        {
+          "i": 7,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            346
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "1030",
+          "enabled": true,
+          "center": [
+            555,
+            373
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "1031",
+          "enabled": true,
+          "center": [
+            555,
+            415
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            555,
+            457
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "1044",
+          "enabled": false,
+          "center": [
+            555,
+            499
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "1080",
+          "enabled": true,
+          "center": [
+            555,
+            541
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "1081",
+          "enabled": true,
+          "center": [
+            555,
+            583
+          ]
+        },
+        {
+          "i": 14,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            609
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "1134",
+          "enabled": true,
+          "center": [
+            555,
+            636
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "1153",
+          "enabled": true,
+          "center": [
+            555,
+            678
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "1900",
+          "enabled": true,
+          "center": [
+            555,
+            720
+          ]
+        },
+        {
+          "i": 18,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            746
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            555,
+            773
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "7800",
+          "enabled": false,
+          "center": [
+            555,
+            815
+          ]
+        },
+        {
+          "i": 21,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            841
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "1093",
+          "enabled": false,
+          "center": [
+            555,
+            868
+          ]
+        },
+        {
+          "i": 23,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            555,
+            894
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            555,
+            921
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "1808",
+        "1810",
+        "1817",
+        "1030",
+        "1031",
+        "1080",
+        "1081",
+        "1134",
+        "1153",
+        "1900"
+      ]
+    },
+    "图层": {
+      "menu_title": "图层(L)",
+      "count": 50,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            67
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "3439",
+          "enabled": true,
+          "center": [
+            736,
+            109
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "3438",
+          "enabled": true,
+          "center": [
+            736,
+            151
+          ]
+        },
+        {
+          "i": 3,
+          "type": "MenuItemControl",
+          "aid": "1135",
+          "enabled": true,
+          "center": [
+            736,
+            193
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            235
+          ]
+        },
+        {
+          "i": 5,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            261
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "3446",
+          "enabled": true,
+          "center": [
+            736,
+            288
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "3447",
+          "enabled": true,
+          "center": [
+            736,
+            330
+          ]
+        },
+        {
+          "i": 8,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            356
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "2983",
+          "enabled": true,
+          "center": [
+            736,
+            383
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            425
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "1397",
+          "enabled": false,
+          "center": [
+            736,
+            467
+          ]
+        },
+        {
+          "i": 12,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            493
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            520
+          ]
+        },
+        {
+          "i": 14,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            562
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "25080",
+          "enabled": false,
+          "center": [
+            736,
+            604
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "11600",
+          "enabled": false,
+          "center": [
+            736,
+            646
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "1103",
+          "enabled": false,
+          "center": [
+            736,
+            688
+          ]
+        },
+        {
+          "i": 18,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            714
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            741
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            783
+          ]
+        },
+        {
+          "i": 21,
+          "type": "MenuItemControl",
+          "aid": "2972",
+          "enabled": true,
+          "center": [
+            736,
+            825
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "22100",
+          "enabled": true,
+          "center": [
+            736,
+            867
+          ]
+        },
+        {
+          "i": 23,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            893
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            920
+          ]
+        },
+        {
+          "i": 25,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            962
+          ]
+        },
+        {
+          "i": 26,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            1004
+          ]
+        },
+        {
+          "i": 27,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1030
+          ]
+        },
+        {
+          "i": 28,
+          "type": "MenuItemControl",
+          "aid": "5217",
+          "enabled": true,
+          "center": [
+            736,
+            1057
+          ]
+        },
+        {
+          "i": 29,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1083
+          ]
+        },
+        {
+          "i": 30,
+          "type": "MenuItemControl",
+          "aid": "2958",
+          "enabled": true,
+          "center": [
+            736,
+            1110
+          ]
+        },
+        {
+          "i": 31,
+          "type": "MenuItemControl",
+          "aid": "2959",
+          "enabled": false,
+          "center": [
+            736,
+            1152
+          ]
+        },
+        {
+          "i": 32,
+          "type": "MenuItemControl",
+          "aid": "1114",
+          "enabled": true,
+          "center": [
+            736,
+            1194
+          ]
+        },
+        {
+          "i": 33,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1220
+          ]
+        },
+        {
+          "i": 34,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            1247
+          ]
+        },
+        {
+          "i": 35,
+          "type": "MenuItemControl",
+          "aid": "3408",
+          "enabled": false,
+          "center": [
+            736,
+            1289
+          ]
+        },
+        {
+          "i": 36,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1315
+          ]
+        },
+        {
+          "i": 37,
+          "type": "MenuItemControl",
+          "aid": "1230",
+          "enabled": false,
+          "center": [
+            736,
+            1342
+          ]
+        },
+        {
+          "i": 38,
+          "type": "MenuItemControl",
+          "aid": "1240",
+          "enabled": false,
+          "center": [
+            736,
+            1384
+          ]
+        },
+        {
+          "i": 39,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1410
+          ]
+        },
+        {
+          "i": 40,
+          "type": "MenuItemControl",
+          "aid": "2957",
+          "enabled": true,
+          "center": [
+            736,
+            1437
+          ]
+        },
+        {
+          "i": 41,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1463
+          ]
+        },
+        {
+          "i": 42,
+          "type": "MenuItemControl",
+          "aid": "2961",
+          "enabled": false,
+          "center": [
+            736,
+            1490
+          ]
+        },
+        {
+          "i": 43,
+          "type": "MenuItemControl",
+          "aid": "2960",
+          "enabled": false,
+          "center": [
+            736,
+            1532
+          ]
+        },
+        {
+          "i": 44,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1558
+          ]
+        },
+        {
+          "i": 45,
+          "type": "MenuItemControl",
+          "aid": "1166",
+          "enabled": true,
+          "center": [
+            736,
+            1585
+          ]
+        },
+        {
+          "i": 46,
+          "type": "MenuItemControl",
+          "aid": "1139",
+          "enabled": true,
+          "center": [
+            736,
+            1627
+          ]
+        },
+        {
+          "i": 47,
+          "type": "MenuItemControl",
+          "aid": "1141",
+          "enabled": true,
+          "center": [
+            736,
+            1669
+          ]
+        },
+        {
+          "i": 48,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            736,
+            1695
+          ]
+        },
+        {
+          "i": 49,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            736,
+            1722
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "3439",
+        "3438",
+        "1135",
+        "3446",
+        "3447",
+        "2983",
+        "2972",
+        "22100",
+        "5217",
+        "2958",
+        "1114",
+        "2957",
+        "1166",
+        "1139",
+        "1141"
+      ]
+    },
+    "文字": {
+      "menu_title": "文字(Y)",
+      "count": 30,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "1522",
+          "enabled": true,
+          "center": [
+            754,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            156
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            754,
+            183
+          ]
+        },
+        {
+          "i": 3,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            209
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "9081",
+          "enabled": false,
+          "center": [
+            754,
+            236
+          ]
+        },
+        {
+          "i": 5,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            262
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "9117",
+          "enabled": false,
+          "center": [
+            754,
+            289
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "9070",
+          "enabled": false,
+          "center": [
+            754,
+            331
+          ]
+        },
+        {
+          "i": 8,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            357
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "1228",
+          "enabled": false,
+          "center": [
+            754,
+            384
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "1229",
+          "enabled": false,
+          "center": [
+            754,
+            426
+          ]
+        },
+        {
+          "i": 11,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            452
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "3542",
+          "enabled": false,
+          "center": [
+            754,
+            479
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "3382",
+          "enabled": false,
+          "center": [
+            754,
+            521
+          ]
+        },
+        {
+          "i": 14,
+          "type": "MenuItemControl",
+          "aid": "22117",
+          "enabled": false,
+          "center": [
+            754,
+            563
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "22125",
+          "enabled": false,
+          "center": [
+            754,
+            605
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "2218",
+          "enabled": false,
+          "center": [
+            754,
+            647
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "9123",
+          "enabled": true,
+          "center": [
+            754,
+            689
+          ]
+        },
+        {
+          "i": 18,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            715
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            754,
+            742
+          ]
+        },
+        {
+          "i": 20,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            768
+          ]
+        },
+        {
+          "i": 21,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            754,
+            795
+          ]
+        },
+        {
+          "i": 22,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            821
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "3390",
+          "enabled": true,
+          "center": [
+            754,
+            848
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "9087",
+          "enabled": true,
+          "center": [
+            754,
+            890
+          ]
+        },
+        {
+          "i": 25,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            916
+          ]
+        },
+        {
+          "i": 26,
+          "type": "MenuItemControl",
+          "aid": "3385",
+          "enabled": false,
+          "center": [
+            754,
+            943
+          ]
+        },
+        {
+          "i": 27,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            754,
+            969
+          ]
+        },
+        {
+          "i": 28,
+          "type": "MenuItemControl",
+          "aid": "9121",
+          "enabled": true,
+          "center": [
+            754,
+            996
+          ]
+        },
+        {
+          "i": 29,
+          "type": "MenuItemControl",
+          "aid": "9122",
+          "enabled": true,
+          "center": [
+            754,
+            1038
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "1522",
+        "9123",
+        "3390",
+        "9087",
+        "9121",
+        "9122"
+      ]
+    },
+    "选择": {
+      "menu_title": "选择(S)",
+      "count": 27,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "1017",
+          "enabled": true,
+          "center": [
+            821,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "1016",
+          "enabled": false,
+          "center": [
+            821,
+            172
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "1943",
+          "enabled": false,
+          "center": [
+            821,
+            214
+          ]
+        },
+        {
+          "i": 3,
+          "type": "MenuItemControl",
+          "aid": "1018",
+          "enabled": false,
+          "center": [
+            821,
+            256
+          ]
+        },
+        {
+          "i": 4,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            282
+          ]
+        },
+        {
+          "i": 5,
+          "type": "MenuItemControl",
+          "aid": "2962",
+          "enabled": true,
+          "center": [
+            821,
+            309
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "2963",
+          "enabled": true,
+          "center": [
+            821,
+            351
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "2982",
+          "enabled": true,
+          "center": [
+            821,
+            393
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "2986",
+          "enabled": true,
+          "center": [
+            821,
+            435
+          ]
+        },
+        {
+          "i": 9,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            461
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "1152",
+          "enabled": true,
+          "center": [
+            821,
+            488
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "1460",
+          "enabled": true,
+          "center": [
+            821,
+            530
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "1461",
+          "enabled": true,
+          "center": [
+            821,
+            572
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "1462",
+          "enabled": true,
+          "center": [
+            821,
+            614
+          ]
+        },
+        {
+          "i": 14,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            640
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "1115",
+          "enabled": true,
+          "center": [
+            821,
+            667
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "2600",
+          "enabled": false,
+          "center": [
+            821,
+            709
+          ]
+        },
+        {
+          "i": 17,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            735
+          ]
+        },
+        {
+          "i": 18,
+          "type": "MenuItemControl",
+          "aid": "1033",
+          "enabled": false,
+          "center": [
+            821,
+            762
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "1034",
+          "enabled": false,
+          "center": [
+            821,
+            804
+          ]
+        },
+        {
+          "i": 20,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            830
+          ]
+        },
+        {
+          "i": 21,
+          "type": "MenuItemControl",
+          "aid": "1971",
+          "enabled": false,
+          "center": [
+            821,
+            857
+          ]
+        },
+        {
+          "i": 22,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            883
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "5069",
+          "enabled": true,
+          "center": [
+            821,
+            910
+          ]
+        },
+        {
+          "i": 24,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            821,
+            936
+          ]
+        },
+        {
+          "i": 25,
+          "type": "MenuItemControl",
+          "aid": "1200",
+          "enabled": true,
+          "center": [
+            821,
+            963
+          ]
+        },
+        {
+          "i": 26,
+          "type": "MenuItemControl",
+          "aid": "1281",
+          "enabled": false,
+          "center": [
+            821,
+            1005
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "1017",
+        "2962",
+        "2963",
+        "2982",
+        "2986",
+        "1152",
+        "1460",
+        "1461",
+        "1462",
+        "1115",
+        "5069",
+        "1200"
+      ]
+    },
+    "滤镜": {
+      "menu_title": "滤镜(T)",
+      "count": 25,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "1019",
+          "enabled": false,
+          "center": [
+            972,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            972,
+            156
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "6440",
+          "enabled": true,
+          "center": [
+            972,
+            183
+          ]
+        },
+        {
+          "i": 3,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            972,
+            209
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "8820",
+          "enabled": true,
+          "center": [
+            972,
+            236
+          ]
+        },
+        {
+          "i": 5,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            972,
+            262
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "-488",
+          "enabled": true,
+          "center": [
+            972,
+            289
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "-489",
+          "enabled": true,
+          "center": [
+            972,
+            331
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "-490",
+          "enabled": true,
+          "center": [
+            972,
+            373
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "1777",
+          "enabled": true,
+          "center": [
+            972,
+            415
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "1778",
+          "enabled": true,
+          "center": [
+            972,
+            457
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "-491",
+          "enabled": true,
+          "center": [
+            972,
+            499
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "-492",
+          "enabled": true,
+          "center": [
+            972,
+            541
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "-493",
+          "enabled": true,
+          "center": [
+            972,
+            583
+          ]
+        },
+        {
+          "i": 14,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            972,
+            609
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            636
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            678
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            720
+          ]
+        },
+        {
+          "i": 18,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            762
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            804
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            846
+          ]
+        },
+        {
+          "i": 21,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            888
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            930
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            972
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            972,
+            1014
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "6440",
+        "8820",
+        "-488",
+        "-489",
+        "-490",
+        "1777",
+        "1778",
+        "-491",
+        "-492",
+        "-493"
+      ]
+    },
+    "视图": {
+      "menu_title": "视图(V)",
+      "count": 34,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1013,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "1105",
+          "enabled": true,
+          "center": [
+            1013,
+            172
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "1106",
+          "enabled": true,
+          "center": [
+            1013,
+            214
+          ]
+        },
+        {
+          "i": 3,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1013,
+            256
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "1112",
+          "enabled": false,
+          "center": [
+            1013,
+            298
+          ]
+        },
+        {
+          "i": 5,
+          "type": "MenuItemControl",
+          "aid": "6400",
+          "enabled": false,
+          "center": [
+            1013,
+            340
+          ]
+        },
+        {
+          "i": 6,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            366
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "1004",
+          "enabled": true,
+          "center": [
+            1013,
+            393
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "1005",
+          "enabled": true,
+          "center": [
+            1013,
+            435
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "1192",
+          "enabled": true,
+          "center": [
+            1013,
+            477
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "21001",
+          "enabled": true,
+          "center": [
+            1013,
+            519
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "1195",
+          "enabled": false,
+          "center": [
+            1013,
+            561
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "1190",
+          "enabled": true,
+          "center": [
+            1013,
+            603
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "1299",
+          "enabled": true,
+          "center": [
+            1013,
+            645
+          ]
+        },
+        {
+          "i": 14,
+          "type": "MenuItemControl",
+          "aid": "1191",
+          "enabled": true,
+          "center": [
+            1013,
+            687
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "1217",
+          "enabled": true,
+          "center": [
+            1013,
+            729
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "1284",
+          "enabled": true,
+          "center": [
+            1013,
+            771
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "1285",
+          "enabled": true,
+          "center": [
+            1013,
+            813
+          ]
+        },
+        {
+          "i": 18,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            839
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "5985",
+          "enabled": true,
+          "center": [
+            1013,
+            866
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1013,
+            908
+          ]
+        },
+        {
+          "i": 21,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            934
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "3500",
+          "enabled": true,
+          "center": [
+            1013,
+            961
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1013,
+            1003
+          ]
+        },
+        {
+          "i": 24,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            1029
+          ]
+        },
+        {
+          "i": 25,
+          "type": "MenuItemControl",
+          "aid": "1002",
+          "enabled": true,
+          "center": [
+            1013,
+            1056
+          ]
+        },
+        {
+          "i": 26,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            1082
+          ]
+        },
+        {
+          "i": 27,
+          "type": "MenuItemControl",
+          "aid": "3520",
+          "enabled": true,
+          "center": [
+            1013,
+            1109
+          ]
+        },
+        {
+          "i": 28,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1013,
+            1151
+          ]
+        },
+        {
+          "i": 29,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            1177
+          ]
+        },
+        {
+          "i": 30,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1013,
+            1204
+          ]
+        },
+        {
+          "i": 31,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1013,
+            1230
+          ]
+        },
+        {
+          "i": 32,
+          "type": "MenuItemControl",
+          "aid": "2967",
+          "enabled": true,
+          "center": [
+            1013,
+            1257
+          ]
+        },
+        {
+          "i": 33,
+          "type": "MenuItemControl",
+          "aid": "2969",
+          "enabled": false,
+          "center": [
+            1013,
+            1299
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "1105",
+        "1106",
+        "1004",
+        "1005",
+        "1192",
+        "21001",
+        "1190",
+        "1299",
+        "1191",
+        "1217",
+        "1284",
+        "1285",
+        "5985",
+        "3500",
+        "1002",
+        "3520",
+        "2967"
+      ]
+    },
+    "窗口": {
+      "menu_title": "窗口(W)",
+      "count": 43,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1277,
+            82
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1277,
+            124
+          ]
+        },
+        {
+          "i": 2,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1277,
+            150
+          ]
+        },
+        {
+          "i": 3,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1277,
+            177
+          ]
+        },
+        {
+          "i": 4,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1277,
+            203
+          ]
+        },
+        {
+          "i": 5,
+          "type": "MenuItemControl",
+          "aid": "30901",
+          "enabled": true,
+          "center": [
+            1277,
+            230
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "7788",
+          "enabled": true,
+          "center": [
+            1277,
+            272
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "2880",
+          "enabled": true,
+          "center": [
+            1277,
+            314
+          ]
+        },
+        {
+          "i": 8,
+          "type": "MenuItemControl",
+          "aid": "1163",
+          "enabled": true,
+          "center": [
+            1277,
+            356
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "6479",
+          "enabled": true,
+          "center": [
+            1277,
+            398
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "1170",
+          "enabled": true,
+          "center": [
+            1277,
+            440
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "3350",
+          "enabled": true,
+          "center": [
+            1277,
+            482
+          ]
+        },
+        {
+          "i": 12,
+          "type": "MenuItemControl",
+          "aid": "9067",
+          "enabled": true,
+          "center": [
+            1277,
+            524
+          ]
+        },
+        {
+          "i": 13,
+          "type": "MenuItemControl",
+          "aid": "1058",
+          "enabled": true,
+          "center": [
+            1277,
+            566
+          ]
+        },
+        {
+          "i": 14,
+          "type": "MenuItemControl",
+          "aid": "4210",
+          "enabled": true,
+          "center": [
+            1277,
+            608
+          ]
+        },
+        {
+          "i": 15,
+          "type": "MenuItemControl",
+          "aid": "1396",
+          "enabled": true,
+          "center": [
+            1277,
+            650
+          ]
+        },
+        {
+          "i": 16,
+          "type": "MenuItemControl",
+          "aid": "1025",
+          "enabled": true,
+          "center": [
+            1277,
+            692
+          ]
+        },
+        {
+          "i": 17,
+          "type": "MenuItemControl",
+          "aid": "7763",
+          "enabled": true,
+          "center": [
+            1277,
+            734
+          ]
+        },
+        {
+          "i": 18,
+          "type": "MenuItemControl",
+          "aid": "1199",
+          "enabled": true,
+          "center": [
+            1277,
+            776
+          ]
+        },
+        {
+          "i": 19,
+          "type": "MenuItemControl",
+          "aid": "1065",
+          "enabled": true,
+          "center": [
+            1277,
+            818
+          ]
+        },
+        {
+          "i": 20,
+          "type": "MenuItemControl",
+          "aid": "1119",
+          "enabled": true,
+          "center": [
+            1277,
+            860
+          ]
+        },
+        {
+          "i": 21,
+          "type": "MenuItemControl",
+          "aid": "1188",
+          "enabled": true,
+          "center": [
+            1277,
+            902
+          ]
+        },
+        {
+          "i": 22,
+          "type": "MenuItemControl",
+          "aid": "6478",
+          "enabled": true,
+          "center": [
+            1277,
+            944
+          ]
+        },
+        {
+          "i": 23,
+          "type": "MenuItemControl",
+          "aid": "1021",
+          "enabled": true,
+          "center": [
+            1277,
+            986
+          ]
+        },
+        {
+          "i": 24,
+          "type": "MenuItemControl",
+          "aid": "7767",
+          "enabled": true,
+          "center": [
+            1277,
+            1028
+          ]
+        },
+        {
+          "i": 25,
+          "type": "MenuItemControl",
+          "aid": "1098",
+          "enabled": true,
+          "center": [
+            1277,
+            1070
+          ]
+        },
+        {
+          "i": 26,
+          "type": "MenuItemControl",
+          "aid": "1167",
+          "enabled": true,
+          "center": [
+            1277,
+            1112
+          ]
+        },
+        {
+          "i": 27,
+          "type": "MenuItemControl",
+          "aid": "1055",
+          "enabled": true,
+          "center": [
+            1277,
+            1154
+          ]
+        },
+        {
+          "i": 28,
+          "type": "MenuItemControl",
+          "aid": "7772",
+          "enabled": true,
+          "center": [
+            1277,
+            1196
+          ]
+        },
+        {
+          "i": 29,
+          "type": "MenuItemControl",
+          "aid": "1046",
+          "enabled": true,
+          "center": [
+            1277,
+            1238
+          ]
+        },
+        {
+          "i": 30,
+          "type": "MenuItemControl",
+          "aid": "3187",
+          "enabled": true,
+          "center": [
+            1277,
+            1280
+          ]
+        },
+        {
+          "i": 31,
+          "type": "MenuItemControl",
+          "aid": "1382",
+          "enabled": true,
+          "center": [
+            1277,
+            1322
+          ]
+        },
+        {
+          "i": 32,
+          "type": "MenuItemControl",
+          "aid": "1355",
+          "enabled": true,
+          "center": [
+            1277,
+            1364
+          ]
+        },
+        {
+          "i": 33,
+          "type": "MenuItemControl",
+          "aid": "3300",
+          "enabled": true,
+          "center": [
+            1277,
+            1406
+          ]
+        },
+        {
+          "i": 34,
+          "type": "MenuItemControl",
+          "aid": "9066",
+          "enabled": true,
+          "center": [
+            1277,
+            1448
+          ]
+        },
+        {
+          "i": 35,
+          "type": "MenuItemControl",
+          "aid": "9068",
+          "enabled": true,
+          "center": [
+            1277,
+            1490
+          ]
+        },
+        {
+          "i": 36,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1277,
+            1516
+          ]
+        },
+        {
+          "i": 37,
+          "type": "MenuItemControl",
+          "aid": "7933",
+          "enabled": false,
+          "center": [
+            1277,
+            1543
+          ]
+        },
+        {
+          "i": 38,
+          "type": "MenuItemControl",
+          "aid": "1111",
+          "enabled": true,
+          "center": [
+            1277,
+            1585
+          ]
+        },
+        {
+          "i": 39,
+          "type": "MenuItemControl",
+          "aid": "1194",
+          "enabled": true,
+          "center": [
+            1277,
+            1627
+          ]
+        },
+        {
+          "i": 40,
+          "type": "MenuItemControl",
+          "aid": "9600",
+          "enabled": true,
+          "center": [
+            1277,
+            1669
+          ]
+        },
+        {
+          "i": 41,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1277,
+            1695
+          ]
+        },
+        {
+          "i": 42,
+          "type": "MenuItemControl",
+          "aid": "-921",
+          "enabled": true,
+          "center": [
+            1277,
+            1722
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "30901",
+        "7788",
+        "2880",
+        "1163",
+        "6479",
+        "1170",
+        "3350",
+        "9067",
+        "1058",
+        "4210",
+        "1396",
+        "1025",
+        "7763",
+        "1199",
+        "1065",
+        "1119",
+        "1188",
+        "6478",
+        "1021",
+        "7767",
+        "1098",
+        "1167",
+        "1055",
+        "7772",
+        "1046",
+        "3187",
+        "1382",
+        "1355",
+        "3300",
+        "9066",
+        "9068",
+        "1111",
+        "1194",
+        "9600",
+        "-921"
+      ]
+    },
+    "帮助": {
+      "menu_title": "帮助(H)",
+      "count": 12,
+      "menu_item_count": null,
+      "items": [
+        {
+          "i": 0,
+          "type": "MenuItemControl",
+          "aid": "5956",
+          "enabled": true,
+          "center": [
+            1364,
+            130
+          ]
+        },
+        {
+          "i": 1,
+          "type": "MenuItemControl",
+          "aid": "15203",
+          "enabled": true,
+          "center": [
+            1364,
+            172
+          ]
+        },
+        {
+          "i": 2,
+          "type": "MenuItemControl",
+          "aid": "15204",
+          "enabled": true,
+          "center": [
+            1364,
+            214
+          ]
+        },
+        {
+          "i": 3,
+          "type": "MenuItemControl",
+          "aid": "1",
+          "enabled": true,
+          "center": [
+            1364,
+            256
+          ]
+        },
+        {
+          "i": 4,
+          "type": "MenuItemControl",
+          "aid": "",
+          "enabled": true,
+          "center": [
+            1364,
+            298
+          ]
+        },
+        {
+          "i": 5,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1364,
+            324
+          ]
+        },
+        {
+          "i": 6,
+          "type": "MenuItemControl",
+          "aid": "15004",
+          "enabled": true,
+          "center": [
+            1364,
+            351
+          ]
+        },
+        {
+          "i": 7,
+          "type": "MenuItemControl",
+          "aid": "15009",
+          "enabled": true,
+          "center": [
+            1364,
+            393
+          ]
+        },
+        {
+          "i": 8,
+          "type": "SeparatorControl",
+          "aid": "",
+          "enabled": false,
+          "center": [
+            1364,
+            419
+          ]
+        },
+        {
+          "i": 9,
+          "type": "MenuItemControl",
+          "aid": "-766",
+          "enabled": true,
+          "center": [
+            1364,
+            446
+          ]
+        },
+        {
+          "i": 10,
+          "type": "MenuItemControl",
+          "aid": "-767",
+          "enabled": true,
+          "center": [
+            1364,
+            488
+          ]
+        },
+        {
+          "i": 11,
+          "type": "MenuItemControl",
+          "aid": "4002",
+          "enabled": true,
+          "center": [
+            1364,
+            530
+          ]
+        }
+      ],
+      "enabled_aids": [
+        "5956",
+        "15203",
+        "15204",
+        "1",
+        "15004",
+        "15009",
+        "-766",
+        "-767",
+        "4002"
+      ]
+    }
+  },
+  "total_enabled_aids": 159
+}

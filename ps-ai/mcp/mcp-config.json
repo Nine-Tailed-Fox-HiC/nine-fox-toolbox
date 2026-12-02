@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "__PY__",
+      "args": [
+        "__ROOT__/mcp/ps_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

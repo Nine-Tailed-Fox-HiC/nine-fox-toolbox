@@ -1,0 +1,11 @@
+# Adobe Python Shop 2027 九尾版 · 纯净版
+# 只装 Photoshop 控制面（8771）要的东西：4 个包，约 30 MB。
+# 装法：<python> -m pip install -r requirements.txt
+#
+# 这个包里没有 AI 桥（8770），所以不需要 numpy / pillow / opencv / onnxruntime。
+# 要用 AI 去背 / 放大 / 补图，请装「Adobe Python Shop 2027 九尾版 Ps-AI优化」那个包，
+# 或者把那个包的 ai 目录整个拷到本包根目录下（psagent 会自动认出来，不用改 config.json）。
+fastapi==0.162.4
+uvicorn==0.54.0
+python-multipart==0.0.33
+requests==2.34.2

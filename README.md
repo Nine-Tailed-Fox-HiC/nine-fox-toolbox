@@ -2,13 +2,14 @@
 
 自己折腾出来的一些工具。能跑、有测试、在用，不是 toy demo。
 
-分成三块，互相独立：
+分成四块，互相独立：
 
 | 目录 | 干什么 | 依赖 |
 |---|---|---|
 | `dy-pipeline/` | 抖音私信接收链路：检测 → 唤智能体 → 领槽 → 派子代理 | Windows + Edge CDP + [DSH](https://github.com/deepseek-ai) 宿主 |
 | `asr-post/` | whisper 转写后处理：词表纠错 + 判分 | Python 3 + faster-whisper + Node 22 |
 | `starmap/` | 把记忆库画成单文件 3D 星图 | Node 22，零依赖 |
+| `ps-ai/` | 把 Photoshop 变成 JSON-RPC 服务：121 个方法 + 88 个 MCP 工具 + 75 个 CLI 命令 | Windows + Photoshop + Python 3 |
 
 ---
 
@@ -76,6 +77,39 @@ Edge 9223 ── dy-hook.mjs ──(排序变了)──> dy-wake.mjs ──POST�
 性能上做了四件事，一千节点不卡：空间哈希物理（27 邻格，250px 截断）、光晕预算（超了退化平涂）、视口剔除、自适应画质（24 帧滑窗 >26ms 降档）。
 
 打开看：`?glow=6&zoom=2.4&q=0` 这些参数能直接观察上面四种机制在工作。
+
+## ps-ai：把 Photoshop 变成一个可以被 AI 调用的服务
+
+Photoshop 自带 ExtendScript，但只能从「文件 → 脚本」里跑，一次一段，跑完就没了。
+要做连续操作（读画布 → 建图层 → 写字 → 导出 → 再校验）就得写一整段脚本，
+中间出错没法停下来问人。
+
+这里把 ExtendScript 拆成 121 个可单独调用的方法，外面套一层 HTTP JSON-RPC。
+于是任何能发 HTTP 的东西都能操作 Photoshop：Python、Node、命令行、MCP 客户端、
+Photoshop 自己的 CEP 面板。
+
+**三档回退**：通道按「CEP 面板 → Generator 插件 → COM」探，前一个不通就降一个。
+实测 `jsx.eval` 走 Generator 约 205–290 ms，CEP 面板到控制面的往返 10 ms 级。
+
+**最值得说的一个坑**：启动一个常驻子进程，我改了四版才通。
+
+| 写法 | 结果 |
+|---|---|
+| `-WindowStyle Hidden` + `-RedirectStandardOutput` | 报「系统找不到指定的文件」，300 秒不返回（两参数互斥） |
+| `-NoNewWindow` + 重定向 | 计划任务能跑，但 `subprocess(capture_output=True)` 调它挂死 600 秒 |
+| `ProcessStartInfo` + `RedirectStandardOutput` + `BeginOutputReadLine` | 脚本 15 秒返回 rc=0，**但服务变成「端口在听、请求一进来就断」** |
+| `-WindowStyle Hidden` 单独用 | 通了 |
+
+第二、三种的死因都不是「没人读 stdout」，是「有管道、另一头关了」——
+常驻进程每处理一个请求往 stdout 写一行，写的目标没了，处理链在写日志那步断掉，
+响应还没发出去连接就关了。
+
+**安全**：RPC 面两道闸，`Content-Type` 必须是 `application/json`（挡浏览器预检），
+外加 `X-YG-Token` 对 `agent/psagent.token`。默认软模式（对不上只打 warn），
+设 `YG_PS_STRICT=1` 才强制 401——因为包里的 MCP 服务、CEP 面板、几十个脚本
+原本都不带令牌，硬开会让 88 个工具全 401。
+
+细节、参数、已知做不到的三件事见 `ps-ai/README.md`，完整手册在 `ps-ai/README-手册.md`。
 
 ---
 

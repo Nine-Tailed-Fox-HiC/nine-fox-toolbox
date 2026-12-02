@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>YG Agent</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; padding:10px; background:#232323; color:#d7d7d7;
+         font:12px/1.5 "Segoe UI", "Microsoft YaHei", sans-serif; }
+  .bar { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+  .dot { width:9px; height:9px; border-radius:50%; background:#c33; }
+  .dot.on { background:#37cc6a; }
+  .tag { font-weight:600; letter-spacing:.3px; }
+  .muted { color:#8a8a8a; margin-left:auto; font-size:11px; }
+  .row { display:flex; gap:6px; margin-bottom:6px; }
+  button { flex:1; padding:6px 4px; border:1px solid #3d3d3d; border-radius:4px;
+           background:#2f2f2f; color:#dcdcdc; cursor:pointer; }
+  button:hover { background:#3a3a3a; }
+  textarea { width:100%; box-sizing:border-box; height:110px; resize:vertical;
+             background:#1b1b1b; color:#cfcfcf; border:1px solid #3a3a3a;
+             border-radius:4px; padding:6px; font:11px/1.45 Consolas, monospace; }
+  #log { margin-top:8px; height:200px; overflow:auto; background:#161616;
+         border:1px solid #333; border-radius:4px; padding:6px;
+         font:11px/1.45 Consolas, monospace; white-space:pre-wrap; }
+  .k { color:#7fb3ff; }
+  .e { color:#ff8080; }
+</style>
+<script src="js/CSInterface.js"></script>
+</head>
+<body>
+  <div class="bar">
+    <span class="dot" id="dot"></span>
+    <span class="tag">YG Agent</span>
+    <span class="muted" id="state">psp/1 初始化…</span>
+  </div>
+  <div class="row">
+    <button id="btnPing">连接检测</button>
+    <button id="btnInfo">PS 信息</button>
+    <button id="btnDoc">文档数据</button>
+  </div>
+  <textarea id="src">var d = app.documents.length ? app.activeDocument : null;
+if (!d) { "无打开文档"; } else { "文档:" + d.name + " " + d.width + "x" + d.height; }</textarea>
+  <div class="row"><button id="btnRun">执行上面的脚本</button></div>
+  <div id="log"></div>
+<script>
+(function () {
+  var AGENT = 'http://127.0.0.1:8771';
+  var cs = new CSInterface();
+  var logEl = document.getElementById('log');
+  var dot = document.getElementById('dot');
+  var stateEl = document.getElementById('state');
+  var seq = 0;
+
+  function log(msg, cls) {
+    var t = new Date().toTimeString().slice(0, 8);
+    var div = document.createElement('div');
+    if (cls) { div.className = cls; }
+    div.textContent = '[' + t + '] ' + msg;
+    logEl.appendChild(div);
+    logEl.scrollTop = logEl.scrollHeight;
+    while (logEl.childNodes.length > 300) { logEl.removeChild(logEl.firstChild); }
+  }
+
+  function setOn(on, text) {
+    dot.className = on ? 'dot on' : 'dot';
+    stateEl.textContent = text || (on ? '已连接 psagent' : '未连接');
+  }
+
+  function post(path, body, cb) {
+    var xhr = new XMLHttpRequest();
+    xhr.open('POST', AGENT + path, true);
+    xhr.setRequestHeader('Content-Type', 'application/json');
+    xhr.timeout = 8000;
+    xhr.onload = function () {
+      var data = null;
+      try { data = JSON.parse(xhr.responseText); } catch (e) { data = { raw: xhr.responseText }; }
+      cb(null, data);
+    };
+    xhr.onerror = function () { cb('network', null); };
+    xhr.ontimeout = function () { cb('timeout', null); };
+    xhr.send(JSON.stringify(body || {}));
+  }
+
+  // ---- 进程内执行：CSInterface.evalScript 直接进 Photoshop ----
+  function evalInPS(jsx, cb) {
+    cs.evalScript(jsx, function (res) {
+      if (res === 'EvalScript error.') { cb('evalScript error', null); }
+      else { cb(null, res); }
+    });
+  }
+
+  // ---- 轮询：agent 有指令就拿过来在 PS 里执行 ----
+  var lastPoll = 0;
+  function poll() {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', AGENT + '/panel/pull?t=' + (++seq), true);
+    xhr.timeout = 5000;
+    xhr.onload = function () {
+      setOn(true, '已连接 psagent');
+      lastPoll = Date.now();
+      var job = null;
+      try { job = JSON.parse(xhr.responseText); } catch (e) { job = null; }
+      if (job && job.id) {
+        log('收到 #' + job.id + ' ' + (job.jsx || '').slice(0, 60).replace(/\s+/g, ' '), 'k');
+        evalInPS(job.jsx || '', function (err, res) {
+          post('/panel/reply', { id: job.id, result: res, error: err || '' }, function () {});
+        });
+      }
+      setTimeout(poll, 250);
+    };
+    xhr.onerror = function () { setOn(false, '未连接（跑 启动.cmd）'); setTimeout(poll, 1500); };
+    xhr.ontimeout = function () { setOn(false, '连接超时'); setTimeout(poll, 1500); };
+    xhr.send();
+  }
+
+  document.getElementById('btnPing').onclick = function () {
+    post('/', { jsonrpc: '2.0', id: 1, method: 'ping', params: {} }, function (err, data) {
+      if (err) { log('连接失败: ' + err, 'e'); setOn(false, '未连接'); return; }
+      log('ping -> ' + JSON.stringify(data.result || data), 'k');
+      setOn(true, '已连接 ' + ((data.result && data.result.service) || 'psagent'));
+    });
+  };
+
+  document.getElementById('btnInfo').onclick = function () {
+    evalInPS('(function(){var r={version:app.version,locale:app.locale,'
+      + 'docs:app.documents.length};return JSON.stringify(r);})()', function (err, res) {
+      if (err) { log('PS 内执行失败: ' + err, 'e'); return; }
+      log('PS 进程内 -> ' + res, 'k');
+    });
+  };
+
+  document.getElementById('btnDoc').onclick = function () {
+    evalInPS('(function(){var d=app.activeDocument;var o={name:d.name,w:d.width,'
+      + 'h:d.height,layers:d.layers.length,sel:false};try{o.sel=d.selection.bounds!=undefined;}'
+      + 'catch(e){}return JSON.stringify(o);})()', function (err, res) {
+      if (err) { log('PS 内执行失败: ' + err, 'e'); return; }
+      log('文档 -> ' + res, 'k');
+    });
+  };
+
+  document.getElementById('btnRun').onclick = function () {
+    var jsx = document.getElementById('src').value;
+    evalInPS(jsx, function (err, res) {
+      if (err) { log('执行失败: ' + err, 'e'); return; }
+      log('结果 -> ' + res, 'k');
+    });
+  };
+
+  log('panel 启动，agent=' + AGENT);
+  post('/panel/hello', { ver: cs.getHostEnvironment().appVersion || '' }, function (err) {
+    if (err) { setOn(false, 'agent 未启动'); } else { setOn(true, '已连接 psagent'); }
+  });
+  poll();
+})();
+</script>
+</body>
+</html>

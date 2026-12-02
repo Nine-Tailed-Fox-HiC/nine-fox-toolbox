@@ -1,0 +1,26 @@
+YG Agent 面板 —— 只需要人工点开一次
+=====================================
+
+为什么必须人工点一次：
+  · Photoshop 的菜单栏是自绘的，Windows 的 UIA 读不到它的菜单项（MenuItem 数量为 0）
+  · 用 SendKeys / 鼠标注入去点，从普通权限进程发给管理员权限的 PS 会被 Windows 的 UIPI 拦掉
+  · 强行把 PS 窗口拉到前台会打断你正在做的事，也会抢鼠标（已按你的要求彻底停掉这类做法）
+
+点一次之后会怎样：
+  PS 会把当前工作区记进首选项，以后每次启动自动恢复 YG Agent 面板，不用再点。
+
+操作（10 秒）：
+  1. 切到 Photoshop 窗口（任务栏上的 Ps 图标）
+  2. 点菜单  窗口(W)
+  3. 找到  "扩展 (旧版)"   把鼠标停上去
+  4. 点子菜单里的  "YG Agent"
+  5. 面板出现后，正常关闭/最小化 PS 即可（不要用任务管理器强杀，优雅退出才会写进首选项）
+
+怎么验证成功：
+  打开命令行跑
+     powershell -NoProfile -Command "=[Text.Encoding]::UTF8.GetBytes('{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"panel.state\",\"params\":{}}'); (Invoke-RestMethod http://127.0.0.1:8771/ -Method Post -ContentType 'application/json; charset=utf-8' -Body ).result"
+  看到  alive = True  就是通了。
+
+面板没开时哪些还能用：
+  · app.info / ping / panel.state / sys.exec / shell.exec / ai.call（AI 去背、超分、擦除）照常
+  · 不能用的只有"在 PS 里执行脚本"这一类：ps.exec / jsx.eval / doc.* / layer.* / selection.get / image.put
