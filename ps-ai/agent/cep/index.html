@@ -1,56 +1,98 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<title>YG Agent</title>
+<title>PS-AI</title>
 <style>
   :root { color-scheme: dark; }
-  body { margin:0; padding:10px; background:#232323; color:#d7d7d7;
-         font:12px/1.5 "Segoe UI", "Microsoft YaHei", sans-serif; }
-  .bar { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
-  .dot { width:9px; height:9px; border-radius:50%; background:#c33; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:8px; background:#232323; color:#d7d7d7;
+         font:12px/1.5 "Segoe UI", "Microsoft YaHei", sans-serif; user-select:none; }
+  .head { display:flex; align-items:center; gap:7px; margin-bottom:7px; }
+  .dot { width:9px; height:9px; border-radius:50%; background:#c33; flex:0 0 auto; }
   .dot.on { background:#37cc6a; }
-  .tag { font-weight:600; letter-spacing:.3px; }
-  .muted { color:#8a8a8a; margin-left:auto; font-size:11px; }
-  .row { display:flex; gap:6px; margin-bottom:6px; }
-  button { flex:1; padding:6px 4px; border:1px solid #3d3d3d; border-radius:4px;
-           background:#2f2f2f; color:#dcdcdc; cursor:pointer; }
-  button:hover { background:#3a3a3a; }
-  textarea { width:100%; box-sizing:border-box; height:110px; resize:vertical;
+  .dot.warn { background:#e0a63a; }
+  .brand { font-weight:600; letter-spacing:.4px; }
+  .ver { color:#7d7d7d; font-size:10.5px; margin-left:auto; }
+  .row { display:flex; gap:5px; margin-bottom:5px; }
+  button { flex:1; padding:6px 3px; border:1px solid #3d3d3d; border-radius:4px;
+           background:#2f2f2f; color:#dcdcdc; cursor:pointer; font-size:11.5px;
+           white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  button:hover:not(:disabled) { background:#3a3a3a; border-color:#4d4d4d; }
+  button:active:not(:disabled) { background:#272727; }
+  button:disabled { opacity:.42; cursor:default; }
+  button.primary { background:#2d4a6b; border-color:#3d608a; }
+  button.primary:hover:not(:disabled) { background:#35567c; }
+  .card { background:#1b1b1b; border:1px solid #333; border-radius:4px;
+          padding:6px 7px; margin-bottom:6px; font-size:11px; line-height:1.6; }
+  .card b { color:#9fc4f0; font-weight:600; }
+  .card .k { color:#8a8a8a; }
+  #log { height:150px; overflow:auto; background:#161616; border:1px solid #333;
+         border-radius:4px; padding:6px; font:11px/1.45 Consolas, "Cascadia Mono", monospace;
+         white-space:pre-wrap; word-break:break-all; user-select:text; }
+  #log .k { color:#7fb3ff; }
+  #log .g { color:#68d391; }
+  #log .e { color:#ff8080; }
+  #log .w { color:#e0a63a; }
+  details { margin-top:6px; }
+  summary { cursor:pointer; color:#8a8a8a; font-size:11px; outline:none; }
+  textarea { width:100%; height:74px; resize:vertical; margin-top:5px;
              background:#1b1b1b; color:#cfcfcf; border:1px solid #3a3a3a;
-             border-radius:4px; padding:6px; font:11px/1.45 Consolas, monospace; }
-  #log { margin-top:8px; height:200px; overflow:auto; background:#161616;
-         border:1px solid #333; border-radius:4px; padding:6px;
-         font:11px/1.45 Consolas, monospace; white-space:pre-wrap; }
-  .k { color:#7fb3ff; }
-  .e { color:#ff8080; }
+             border-radius:4px; padding:5px; font:11px/1.45 Consolas, monospace; }
+  .hint { color:#7d7d7d; font-size:10.5px; margin-top:5px; line-height:1.5; }
 </style>
 <script src="js/CSInterface.js"></script>
 </head>
 <body>
-  <div class="bar">
-    <span class="dot" id="dot"></span>
-    <span class="tag">YG Agent</span>
-    <span class="muted" id="state">psp/1 初始化…</span>
-  </div>
-  <div class="row">
-    <button id="btnPing">连接检测</button>
-    <button id="btnInfo">PS 信息</button>
-    <button id="btnDoc">文档数据</button>
-  </div>
+
+<div class="head">
+  <span class="dot" id="dot"></span>
+  <span class="brand">PS-AI</span>
+  <span class="ver" id="ver">…</span>
+</div>
+
+<div class="card" id="status">
+  <div><span class="k">状态</span> <b id="stText">正在检测…</b></div>
+  <div><span class="k">版本</span> <b id="stEdition">—</b></div>
+  <div><span class="k">插件</span> <b id="stPlugin">—</b></div>
+</div>
+
+<div class="row">
+  <button id="btnInstall" class="primary" title="选一个插件 zip 装进去">装插件</button>
+  <button id="btnFetch" title="从发布服务器下载最新的插件装进来">从网络拉</button>
+</div>
+<div class="row">
+  <button id="btnStart" title="启动本地控制面（8771）">启动控制面</button>
+  <button id="btnDoctor" title="检查文件、依赖、端口">体检</button>
+</div>
+<div class="row">
+  <button id="btnFolder" title="在资源管理器里打开包根">打开目录</button>
+  <button id="btnRefresh" title="重新读状态">刷新</button>
+</div>
+
+<div id="log"></div>
+
+<details>
+  <summary>JSX 控制台（高级）</summary>
   <textarea id="src">var d = app.documents.length ? app.activeDocument : null;
 if (!d) { "无打开文档"; } else { "文档:" + d.name + " " + d.width + "x" + d.height; }</textarea>
-  <div class="row"><button id="btnRun">执行上面的脚本</button></div>
-  <div id="log"></div>
+  <div class="row" style="margin-top:5px"><button id="btnRun">执行上面的脚本</button></div>
+</details>
+
+<div class="hint" id="hint"></div>
+
 <script>
 (function () {
   var AGENT = 'http://127.0.0.1:8771';
-  var cs = new CSInterface();
-  var logEl = document.getElementById('log');
-  var dot = document.getElementById('dot');
-  var stateEl = document.getElementById('state');
-  var seq = 0;
+  var cs = null;
+  try { cs = new CSInterface(); } catch (e) { cs = null; }
 
+  var $ = function (id) { return document.getElementById(id); };
+  var logEl = $('log');
+  var dot = $('dot');
+  var busy = false;
+
+  /* ---------- 日志 ---------- */
   function log(msg, cls) {
     var t = new Date().toTimeString().slice(0, 8);
     var div = document.createElement('div');
@@ -58,99 +100,222 @@ if (!d) { "无打开文档"; } else { "文档:" + d.name + " " + d.width + "x" +
     div.textContent = '[' + t + '] ' + msg;
     logEl.appendChild(div);
     logEl.scrollTop = logEl.scrollHeight;
-    while (logEl.childNodes.length > 300) { logEl.removeChild(logEl.firstChild); }
+    while (logEl.childNodes.length > 400) { logEl.removeChild(logEl.firstChild); }
   }
 
-  function setOn(on, text) {
-    dot.className = on ? 'dot on' : 'dot';
-    stateEl.textContent = text || (on ? '已连接 psagent' : '未连接');
+  function mark(kind, text) {
+    dot.className = kind === 'on' ? 'dot on' : (kind === 'warn' ? 'dot warn' : 'dot');
+    $('stText').textContent = text;
   }
 
-  function post(path, body, cb) {
+  function setBusy(b) {
+    busy = b;
+    var ids = ['btnInstall', 'btnFetch', 'btnStart', 'btnDoctor', 'btnFolder', 'btnRefresh'];
+    for (var i = 0; i < ids.length; i++) { $(ids[i]).disabled = b; }
+  }
+
+  /* ---------- 包根 ----------
+   * 两路取，先试 CEP 的 getSystemPath('extension')，拿不到再用 location.href 剥。
+   * 包根 = <ext>/../../../  （<包根>/agent/cep）
+   */
+  var ROOT = '';
+  (function () {
+    var ext = '';
+    try { ext = cs.getSystemPath('extension') || ''; } catch (e) { ext = ''; }
+    if (!ext) {
+      try {
+        var h = decodeURIComponent(location.href);
+        h = h.replace(/^file:\/\/\//i, '').replace(/^file:\/\//i, '');
+        ext = h.replace(/\/index\.html.*$/i, '');
+        ext = ext.replace(/^\/+/, '');
+        if (/^[a-zA-Z]:/.test(ext)) { ext = ext; }
+      } catch (e) { ext = ''; }
+    }
+    if (ext) {
+      ROOT = ext.replace(/[\\\/]+$/, '')
+                .replace(/[\\\/]?cep$/i, '')
+                .replace(/[\\\/]?agent$/i, '');
+    }
+    ROOT = ROOT.replace(/\//g, '\\');
+  })();
+
+  /* ---------- PS 内执行 ---------- */
+  function jsx(code, cb) {
+    if (!cs) { cb('不在 CEP 环境里', null); return; }
+    try {
+      cs.evalScript(code, function (r) {
+        if (r === 'EvalScript error.') { cb('EvalScript error.', null); }
+        else { cb(null, r); }
+      });
+    } catch (e) { cb(e.message, null); }
+  }
+
+  /* ---------- 8771 RPC ---------- */
+  function rpc(method, params, timeoutMs, cb) {
     var xhr = new XMLHttpRequest();
-    xhr.open('POST', AGENT + path, true);
+    xhr.open('POST', AGENT + '/rpc', true);
     xhr.setRequestHeader('Content-Type', 'application/json');
-    xhr.timeout = 8000;
+    xhr.timeout = timeoutMs || 15000;
     xhr.onload = function () {
-      var data = null;
-      try { data = JSON.parse(xhr.responseText); } catch (e) { data = { raw: xhr.responseText }; }
-      cb(null, data);
+      var j = null;
+      try { j = JSON.parse(xhr.responseText); } catch (e) { j = null; }
+      if (!j) { cb('响应不是 JSON：' + xhr.responseText.slice(0, 160), null); return; }
+      if (j.error) { cb((j.error && j.error.message) || 'RPC error', null); return; }
+      cb(null, j.result);
     };
-    xhr.onerror = function () { cb('network', null); };
-    xhr.ontimeout = function () { cb('timeout', null); };
-    xhr.send(JSON.stringify(body || {}));
+    xhr.onerror = function () { cb('控制面没起（点「启动控制面」）', null); };
+    xhr.ontimeout = function () { cb('超时（' + (timeoutMs / 1000) + ' 秒）', null); };
+    xhr.send(JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method: method, params: params || {} }));
   }
 
-  // ---- 进程内执行：CSInterface.evalScript 直接进 Photoshop ----
-  function evalInPS(jsx, cb) {
-    cs.evalScript(jsx, function (res) {
-      if (res === 'EvalScript error.') { cb('evalScript error', null); }
-      else { cb(null, res); }
-    });
-  }
-
-  // ---- 轮询：agent 有指令就拿过来在 PS 里执行 ----
-  var lastPoll = 0;
-  function poll() {
-    var xhr = new XMLHttpRequest();
-    xhr.open('GET', AGENT + '/panel/pull?t=' + (++seq), true);
-    xhr.timeout = 5000;
-    xhr.onload = function () {
-      setOn(true, '已连接 psagent');
-      lastPoll = Date.now();
-      var job = null;
-      try { job = JSON.parse(xhr.responseText); } catch (e) { job = null; }
-      if (job && job.id) {
-        log('收到 #' + job.id + ' ' + (job.jsx || '').slice(0, 60).replace(/\s+/g, ' '), 'k');
-        evalInPS(job.jsx || '', function (err, res) {
-          post('/panel/reply', { id: job.id, result: res, error: err || '' }, function () {});
-        });
+  /* ---------- 状态 ---------- */
+  function refresh() {
+    rpc('ping', {}, 6000, function (err, r) {
+      if (err) {
+        mark('off', '未连接');
+        $('stEdition').textContent = '—';
+        $('stPlugin').textContent = '—';
+        $('ver').textContent = 'PS ' + psVersion();
+        return;
       }
-      setTimeout(poll, 250);
-    };
-    xhr.onerror = function () { setOn(false, '未连接（跑 启动.cmd）'); setTimeout(poll, 1500); };
-    xhr.ontimeout = function () { setOn(false, '连接超时'); setTimeout(poll, 1500); };
-    xhr.send();
+      mark('on', '已连接');
+      $('ver').textContent = 'PS ' + psVersion();
+      var ed = r.edition === 'full' ? '完整版（含 AI）' : (r.edition === 'pure' ? '纯净版' : '—');
+      $('stEdition').textContent = ed + (r.version ? ' · ' + r.version : '');
+      $('stPlugin').textContent = r.plugin_installed_at
+        ? ('已装 · ' + r.plugin_installed_at)
+        : (r.edition === 'full' ? '已装' : '未装');
+      $('hint').textContent = r.edition === 'pure'
+        ? '点「装插件」选一个 zip，或点「从网络拉」直接下最新的。'
+        : '';
+    });
   }
 
-  document.getElementById('btnPing').onclick = function () {
-    post('/', { jsonrpc: '2.0', id: 1, method: 'ping', params: {} }, function (err, data) {
-      if (err) { log('连接失败: ' + err, 'e'); setOn(false, '未连接'); return; }
-      log('ping -> ' + JSON.stringify(data.result || data), 'k');
-      setOn(true, '已连接 ' + ((data.result && data.result.service) || 'psagent'));
+  var _psVer = '';
+  function psVersion() {
+    if (_psVer) { return _psVer; }
+    try {
+      var env = cs.getHostEnvironment();
+      _psVer = env.appVersion || '?';
+    } catch (e) { _psVer = '?'; }
+    return _psVer;
+  }
+
+  /* ---------- 装插件：本地文件 ---------- */
+  function installFromFile() {
+    if (busy) { return; }
+    jsx('YG.pickZip()', function (err, path) {
+      if (err) { log('弹文件框失败：' + err, 'e'); return; }
+      if (!path) { log('取消', 'w'); return; }
+      log('选中 ' + path, 'k');
+      doInstall({ source: path }, 900);
+    });
+  }
+
+  /* ---------- 装插件：网络 ---------- */
+  function installFromNet() {
+    if (busy) { return; }
+    log('查最新插件版本…', 'k');
+    rpc('update.check', {}, 30000, function (err, r) {
+      if (err) { log('查更新失败：' + err, 'e'); return; }
+      var f = (r && r.files && r.files.plugin) || null;
+      if (!f || !f.url) {
+        log('update.json 里没有 plugin 档，换成选文件', 'w');
+        installFromFile();
+        return;
+      }
+      log('远端插件 ' + Math.round((f.size || 0) / 1048576) + ' MB，开始下载…', 'k');
+      doInstall({ url: f.url, sha256: f.sha256 || '' }, 1800);
+    });
+  }
+
+  function doInstall(params, timeoutSec) {
+    setBusy(true);
+    var t0 = Date.now();
+    log('安装中，最多等 ' + timeoutSec + ' 秒…', 'k');
+    rpc('plugin.install', params, timeoutSec * 1000, function (err, r) {
+      setBusy(false);
+      var sec = ((Date.now() - t0) / 1000).toFixed(1);
+      if (err) { log('装失败（' + sec + 's）：' + err, 'e'); refresh(); return; }
+      log('装好了（' + sec + 's）', 'g');
+      log(JSON.stringify(r).slice(0, 500), 'g');
+      if (r && r.restart && r.restart.ok === false) {
+        log('控制面没自动重启，手动点「启动控制面」', 'w');
+      }
+      refresh();
+    });
+  }
+
+  /* ---------- 启动控制面 ---------- */
+  function startAgent() {
+    if (!ROOT) { log('认不出包根，先在 JSX 控制台跑 YG.getRoot() 看看', 'e'); return; }
+    var bat = ROOT + '\\\u542f\u52a8.cmd';
+    log('起 ' + bat, 'k');
+    jsx('YG.run(' + JSON.stringify(bat) + ', "")', function (err, r) {
+      if (err) { log('起不来：' + err, 'e'); return; }
+      log(String(r).slice(0, 200), 'k');
+      var n = 0;
+      var t = setInterval(function () {
+        n++;
+        rpc('ping', {}, 3000, function (e2, r2) {
+          if (!e2) {
+            clearInterval(t);
+            log('控制面起来了（' + n + ' 秒）', 'g');
+            refresh();
+          } else if (n >= 20) {
+            clearInterval(t);
+            log('20 秒还没起来，看 logs\\agent.err.log', 'e');
+          }
+        });
+      }, 1000);
+    });
+  }
+
+  /* ---------- 体检 ---------- */
+  function doctor() {
+    rpc('plugin.state', {}, 15000, function (err, r) {
+      if (err) { log('体检失败：' + err, 'e'); return; }
+      log('--- plugin.state', 'g');
+      log(JSON.stringify(r, null, 2), 'g');
+      $('stPlugin').textContent = r.ai_server_exists ? '已装' : '未装';
+      if (r.models_count !== undefined) {
+        $('stEdition').textContent = (r.ai_server_exists ? '完整版（含 AI）' : '纯净版')
+          + ' · 模型 ' + r.models_count + ' 个';
+      }
+    });
+  }
+
+  /* ---------- 打开目录 ---------- */
+  function openFolder() {
+    if (!ROOT) { log('认不出包根', 'e'); return; }
+    jsx('YG.run(' + JSON.stringify('explorer.exe') + ', ' + JSON.stringify('"' + ROOT + '"') + ')',
+      function (err, r) { log(err ? ('失败：' + err) : '已打开 ' + ROOT, err ? 'e' : 'k'); });
+  }
+
+  /* ---------- 绑定 ---------- */
+  $('btnInstall').onclick = installFromFile;
+  $('btnFetch').onclick = installFromNet;
+  $('btnStart').onclick = startAgent;
+  $('btnDoctor').onclick = doctor;
+  $('btnFolder').onclick = openFolder;
+  $('btnRefresh').onclick = function () { log('刷新…', 'k'); refresh(); };
+
+  $('btnRun').onclick = function () {
+    var code = $('src').value;
+    jsx(code, function (err, r) {
+      if (err) { log('执行失败：' + err, 'e'); return; }
+      log('结果 -> ' + r, 'k');
     });
   };
 
-  document.getElementById('btnInfo').onclick = function () {
-    evalInPS('(function(){var r={version:app.version,locale:app.locale,'
-      + 'docs:app.documents.length};return JSON.stringify(r);})()', function (err, res) {
-      if (err) { log('PS 内执行失败: ' + err, 'e'); return; }
-      log('PS 进程内 -> ' + res, 'k');
-    });
-  };
-
-  document.getElementById('btnDoc').onclick = function () {
-    evalInPS('(function(){var d=app.activeDocument;var o={name:d.name,w:d.width,'
-      + 'h:d.height,layers:d.layers.length,sel:false};try{o.sel=d.selection.bounds!=undefined;}'
-      + 'catch(e){}return JSON.stringify(o);})()', function (err, res) {
-      if (err) { log('PS 内执行失败: ' + err, 'e'); return; }
-      log('文档 -> ' + res, 'k');
-    });
-  };
-
-  document.getElementById('btnRun').onclick = function () {
-    var jsx = document.getElementById('src').value;
-    evalInPS(jsx, function (err, res) {
-      if (err) { log('执行失败: ' + err, 'e'); return; }
-      log('结果 -> ' + res, 'k');
-    });
-  };
-
-  log('panel 启动，agent=' + AGENT);
-  post('/panel/hello', { ver: cs.getHostEnvironment().appVersion || '' }, function (err) {
-    if (err) { setOn(false, 'agent 未启动'); } else { setOn(true, '已连接 psagent'); }
+  /* ---------- 启动 ---------- */
+  log('面板启动', 'k');
+  log('包根 ' + (ROOT || '(认不出)'), 'k');
+  jsx('YG.getRoot()', function (err, r) {
+    if (!err && r) { log(String(r), 'k'); }
   });
-  poll();
+  refresh();
+  setInterval(refresh, 8000);
 })();
 </script>
 </body>
